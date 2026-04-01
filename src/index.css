@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Подключение шрифта Audex в современных форматах */
+@font-face {
+  font-family: 'Audex';
+  src: url('/fonts/Audex-Regular.woff2') format('woff2'),
+       url('/fonts/Audex-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* обеспечивает быстрый показ текста */
+}
+
+/* Если есть полужирное начертание, можно добавить отдельно */
+/* @font-face {
+  font-family: 'Audex';
+  src: url('/fonts/Audex-Bold.woff2') format('woff2'),
+       url('/fonts/Audex-Bold.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+} */
+
+* {
+  font-family: 'Audex', 'Orbitron', monospace;
+}
